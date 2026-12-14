@@ -1,0 +1,27 @@
+# Build artifacts and runtime outputs
+dist/
+*.exe
+*.pdb
+*.tmp
+
+# Local keys, settings, logs, and history (never commit)
+*.dat
+captions-key.dat
+config.ini
+*.cfg
+*.ini
+*.log
+usage-stats.json
+selection-history.json
+custom-prompts.json
+.env
+.env.*
+*.local
+
+# IDE and local backups
+.vs/
+.vscode/
+.idea/
+backups/
+Thumbs.db
+Desktop.ini
