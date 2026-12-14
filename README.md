@@ -1,5 +1,7 @@
 # Gemini Floating Ball
 
+> 中文版：[gemini-floating-ball](https://github.com/nimenxinerge-sudo/gemini-floating-ball)
+
 A zero-dependency Windows desktop AI widget featuring a **4-layer 3D crystal orb**, **system-wide silent text-selection assistant**, **multi-provider LLM routing**, **8-language translation & live system-audio captions**, and an integrated **Workspace Hub** for token analytics, history, custom prompts, and live visual theming.
 
 > **Pure Windows Native (.NET Framework 4.x)** — Builds in 2 seconds with built-in `csc.exe`. No Visual Studio, Electron, or heavy runtime installers required.
@@ -136,3 +138,4 @@ Testing on different Windows DPI settings, monitors, or OpenAI-compatible endpoi
 ## License
 
 Released under the [MIT License](LICENSE).
+
